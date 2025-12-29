@@ -1,9 +1,8 @@
 # Prism
 
-A word search game where you create puzzles from themes, solve them, and mint as NFTs on Base.
+A word search mobile game where you create puzzles from themes, solve them, and mint as NFTs on Base.
 
-![Screenshot 1](./screenshots/screenshot1.jpg)
-![Screenshot 2](./screenshots/screenshot2.jpg)
+<img src="./screenshots/screenshot1.jpg" width="48%" /> <img src="./screenshots/screenshot2.jpg" width="48%" />
 
 ## Backend
 
